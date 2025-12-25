@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intcore - Blog & Insights</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/Blog.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Al-Kun</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="Blog.html" style="color:white!important">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+                </ul>
+            </div>
+            <div class="d-none d-lg-flex gap-3">
+                <a href="#" class="call-btn"><i class="fa-solid fa-phone"></i></a>
+                <a href="#contact" class="btn btn-sm btn-gradient d-flex align-items-center">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg-glow"></div>
+        <div class="container position-relative z-2 text-center">
+            <div class="gsap-hero-anim">
+                <div class="badge-soft-red mb-3"><i class="fa-solid fa-pen-nib me-2"></i> Latest Articles & Insights</div>
+                <h1 class="hero-title">Our <span class="text-gradient-red">Blog</span></h1>
+                <p class="hero-subtitle mb-5">
+                    Expert insights on software development, technology trends, and digital innovation to help you stay ahead.
+                </p>
+                
+                <!-- Stats -->
+                <div class="d-flex justify-content-center gap-4 gap-md-5 mb-5 stats-row">
+                    <div class="d-flex align-items-center gap-2">
+                        <div class="stat-icon"><i class="fa-solid fa-file-lines"></i></div>
+                        <div class="text-start">
+                            <h6 class="mb-0 fw-bold">100+</h6>
+                            <span class="small text-muted">Articles</span>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <div class="stat-icon text-success bg-success-subtle"><i class="fa-solid fa-users"></i></div>
+                        <div class="text-start">
+                            <h6 class="mb-0 fw-bold">10K+</h6>
+                            <span class="small text-muted">Readers</span>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-2">
+                        <div class="stat-icon text-info bg-info-subtle"><i class="fa-solid fa-hashtag"></i></div>
+                        <div class="text-start">
+                            <h6 class="mb-0 fw-bold">15+</h6>
+                            <span class="small text-muted">Topics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-wrapper mx-auto">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" class="form-control search-input" placeholder="Search articles...">
+                    <button class="btn btn-gradient btn-search">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid Section -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="row g-4" id="blogGrid">
+                <!-- Blog cards injected via JS -->
+            </div>
+
+            <!-- Pagination -->
+            <div class="text-center mt-5 pt-4 load-more-container">
+                <button class="btn btn-outline-custom mb-3" id="loadMoreBtn">
+                    Load More <i class="fa-solid fa-rotate-right ms-2"></i>
+                </button>
+                <p class="small text-muted">Showing <span id="visibleCount">0</span> of <span id="totalCount">0</span> articles</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-card newsletter-anim">
+                <div class="icon-glow mb-3"><i class="fa-solid fa-envelope"></i></div>
+                <h2 class="mb-3">Stay in the <span class="text-gradient-red">Loop</span></h2>
+                <p class="text-muted mb-4 max-w-600 mx-auto">Get the latest articles, insights, and tech updates delivered straight to your inbox. No spam, just valuable content.</p>
+                
+                <div class="d-flex justify-content-center gap-3 gap-md-4 flex-wrap text-white small">
+                    <span><i class="fa-solid fa-circle-check text-danger me-2"></i> Weekly digest</span>
+                    <span><i class="fa-solid fa-circle-check text-danger me-2"></i> Expert insights</span>
+                    <span><i class="fa-solid fa-circle-check text-danger me-2"></i> Exclusive content</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-4 d-block" href="#">intcore</a>
+                    <p class="small text-muted mb-4">Transforming your digital vision into reality through dedicated resources, mobile apps, and UI/UX digital marketing solutions.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2 footer-col">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog & News</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3 footer-col">
+                    <h5>Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">UI/UX Design</a></li>
+                        <li><a href="#">Mobile App Development</a></li>
+                        <li><a href="#">Web App Development</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3 footer-col">
+                    <h5>Products</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Event Ticketing</a></li>
+                        <li><a href="#">E-Commerce</a></li>
+                        <li><a href="#">CMS Website</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary border-opacity-25 mt-5 pt-4 d-flex justify-content-between flex-wrap small text-muted">
+                <span>© 2025 Intcore. All rights reserved.</span>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-muted">Privacy Policy</a>
+                    <a href="#" class="text-muted">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="assets/js/Blog.js"></script>
+</body>
+</html>

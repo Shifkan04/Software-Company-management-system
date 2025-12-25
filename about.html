@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intcore - About Us</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/about.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Al-Kun</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html" style="color:white!important">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+                </ul>
+            </div>
+            <div class="d-none d-lg-flex gap-3">
+                <a href="#" class="call-btn"><i class="fa-solid fa-phone"></i></a>
+                <a href="#contact" class="btn btn-sm btn-gradient d-flex align-items-center">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg-glow"></div>
+        <div class="container position-relative z-2">
+            <div class="gsap-hero-anim">
+                <div class="badge-soft-red mb-3"><i class="fa-solid fa-users me-2"></i> Our Team</div>
+                <h1 class="hero-title">Unlocking Growth: by <span class="text-gradient-red">Our<br>Expert Team</span></h1>
+                <p class="hero-subtitle">
+                    Intcore offers the best digital services for mobile apps, web apps development, hosting, DevOps services, and digital performance marketing. We have been developing global brands since 2014.
+                </p>
+                <div class="mt-4">
+                    <a href="#our-journey" class="btn-scroll-down">
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section (Our Journey) -->
+    <section class="timeline-section" id="our-journey">
+        <div class="container text-center">
+            <span class="badge-soft-border mb-3"><i class="fa-solid fa-flag me-2"></i> Our Journey</span>
+            <h2 class="section-title mb-2">Who is <span class="text-gradient-red">Intcore Company?</span></h2>
+            <p class="text-muted mb-5">A decade of innovation, crafting exceptional digital solutions that transform businesses globally.</p>
+
+            <!-- Year Slider -->
+            <div class="timeline-wrapper">
+                <button class="nav-arrow prev-btn" onclick="slideYears(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="years-container" id="yearsContainer">
+                    <!-- Years injected via JS -->
+                </div>
+                <button class="nav-arrow next-btn" onclick="slideYears(1)"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+
+            <!-- Content Display -->
+            <div class="timeline-content-area mt-5">
+                <div class="timeline-bg-year" id="bgYear">2022</div>
+                
+                <div class="timeline-card" id="timelineCard">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-chart-line" id="timelineIcon"></i>
+                    </div>
+                    <div class="text-content">
+                        <span class="badge-year" id="cardYear">2022</span>
+                        <h3 id="cardTitle">Continues Growing Global</h3>
+                        <p id="cardDesc">Intcore continues to grow by serving several global brands and government entities, including The Ministry of Telecommunications Egypt. Additionally, we are expanding our customer base to include countries such as the USA, Qatar, and Kuwait.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="vision-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-soft-red mb-3">Our Purpose</span>
+                <h2 class="section-title text-dark">What is Intcore <span class="text-gradient-red">Vision & Mission?</span></h2>
+            </div>
+
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="vision-image-wrapper vision-anim">
+                        <img src="https://placehold.co/600x400/f8f9fa/e2e8f0?text=Vision+Illustration" alt="Vision Illustration" class="img-fluid rounded-4">
+                        <!-- Decorative Elements -->
+                        <div class="dec-circle"></div>
+                        <div class="dec-dots"></div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <!-- Vision Card -->
+                    <div class="vm-card vision-anim">
+                        <div class="d-flex gap-3">
+                            <div class="vm-icon"><i class="fa-solid fa-eye"></i></div>
+                            <div>
+                                <h5>Our Vision</h5>
+                                <p class="text-muted small mb-0">Intcore is a leading digital solutions company focused on bringing the world to the digital era. Having an innovative team with more than 10 years of experience.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mission Card -->
+                    <div class="vm-card mt-4 vision-anim">
+                        <div class="d-flex gap-3">
+                            <div class="vm-icon"><i class="fa-solid fa-rocket"></i></div>
+                            <div>
+                                <h5>Our Mission</h5>
+                                <p class="text-muted small mb-0">Having an innovative team with more than 20 years of experience, Intcore offers wide services and products that foster your digital presence and drive business growth.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stats Row -->
+                    <div class="row mt-5 text-center vision-anim">
+                        <div class="col-4 border-end">
+                            <h3 class="fw-bold text-danger">10+</h3>
+                            <span class="small text-muted">Years</span>
+                        </div>
+                        <div class="col-4 border-end">
+                            <h3 class="fw-bold text-danger">500+</h3>
+                            <span class="small text-muted">Projects</span>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold text-danger">40+</h3>
+                            <span class="small text-muted">Countries</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promises Section -->
+    <section class="promises-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-soft-border mb-3">Our Commitments</span>
+                <h2 class="section-title">What we are <span class="text-gradient-red">Promising You?</span></h2>
+                <p class="text-muted">Our commitment to excellence is backed by these core promises.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="promise-card promise-anim">
+                        <div class="p-icon"><i class="fa-solid fa-clock"></i></div>
+                        <h5>Commitment on time delivery</h5>
+                        <p>We guarantee on-time delivery for all projects, ensuring your business never misses a deadline.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="promise-card promise-anim">
+                        <div class="p-icon"><i class="fa-solid fa-money-bill-wave"></i></div>
+                        <h5>Money back guarantee</h5>
+                        <p>Your satisfaction is our priority. If not satisfied, we offer a hassle-free money-back guarantee.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="promise-card promise-anim">
+                        <div class="p-icon"><i class="fa-solid fa-handshake"></i></div>
+                        <h5>Effective partnerships</h5>
+                        <p>We build lasting relationships with our clients, becoming true partners in their success journey.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="promise-card promise-anim">
+                        <div class="p-icon"><i class="fa-solid fa-user-tie"></i></div>
+                        <h5>Expert consultation</h5>
+                        <p>Access to industry experts who provide valuable insights and strategic guidance for your projects.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="promise-card promise-anim">
+                        <div class="p-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h5>Transparent communication</h5>
+                        <p>Open and honest communication at every step, keeping you informed throughout the process.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="promise-card promise-anim">
+                        <div class="p-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h5>Result oriented solutions</h5>
+                        <p>Our focus is always on delivering measurable results that drive your business growth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-soft-red mb-3"><i class="fa-solid fa-heart me-2"></i> What Drives Us</span>
+                <h2 class="section-title">What is our <span class="text-gradient-red">Core Values?</span></h2>
+                <p class="text-muted">The fundamental beliefs that guide our actions and define who we are.</p>
+            </div>
+
+            <div class="row g-4 align-items-center">
+                <!-- Left Column: List -->
+                <div class="col-lg-5">
+                    <div class="values-list" id="valuesList">
+                        <!-- Items injected via JS -->
+                    </div>
+                </div>
+
+                <!-- Right Column: Content -->
+                <div class="col-lg-7">
+                    <div class="value-content-card" id="valueContentCard">
+                        <div class="vc-icon-large" id="vcIcon">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="vc-text">
+                            <h3 class="mb-3" id="vcTitle">Achievement Oriented</h3>
+                            <p class="text-muted" id="vcDesc">Focusing on surpassing goals, driving performance, fostering innovation, and recognizing accomplishments within a high-performance culture.</p>
+                        </div>
+                        <div class="vc-bg-num" id="vcNum">01</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-soft-red mb-3">Get In Touch</span>
+                <h2 class="section-title text-dark">Start Your Next <span class="text-gradient-red">Big Project</span></h2>
+                <p class="text-muted">Got an idea? Tell us about it, and we'll bring it to life.</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Info Side -->
+                <div class="col-lg-4">
+                    <div class="contact-info-card h-100">
+                        <div class="mb-4">
+                            <div class="d-flex gap-3 mb-3">
+                                <div class="c-icon"><i class="fa-solid fa-building"></i></div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">UAE Office</h6>
+                                    <p class="small text-muted mb-0">501 The Binary Tower by Omniyat Business Bay, Dubai</p>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-3 mb-3">
+                                <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <p class="small text-muted mb-0">+971 58 665 1844</p>
+                                    <p class="small text-muted mb-0">info@intcore.com</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <div class="d-flex gap-3 mb-3">
+                                <div class="c-icon"><i class="fa-solid fa-landmark"></i></div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Egypt Office</h6>
+                                    <p class="small text-muted mb-0">Villa 79 North Chouyfat, New Cairo, Egypt</p>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-3">
+                                <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <p class="small text-muted mb-0">+201000 150 51</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="my-4 text-muted">
+
+                        <h6 class="fw-bold mb-3">Follow Us</h6>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-btn"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Side -->
+                <div class="col-lg-8">
+                    <div class="contact-form-card">
+                        <h5 class="mb-4">Send us a Message</h5>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label small">Full Name *</label>
+                                <input type="text" class="form-control" placeholder="John Doe">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small">Email Address *</label>
+                                <input type="email" class="form-control" placeholder="info@intcore.com">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small">Phone Number *</label>
+                                <input type="tel" class="form-control" placeholder="+971 ...">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small">Budget Range</label>
+                                <select class="form-select form-control">
+                                    <option>Select budget range</option>
+                                    <option>$10k - $25k</option>
+                                    <option>$25k+</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label small">Project Details</label>
+                                <textarea class="form-control" rows="4" placeholder="Tell us about your project..."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-gradient w-100">Send Message <i class="fa-solid fa-paper-plane ms-2"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-4 d-block" href="#">intcore</a>
+                    <p class="small text-muted mb-4">Transforming your digital vision into reality through dedicated resources, mobile apps, and UI/UX digital marketing solutions.</p>
+                </div>
+                <div class="col-6 col-lg-2 footer-col">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3 footer-col">
+                    <h5>Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">UI/UX Design</a></li>
+                        <li><a href="#">Mobile App Development</a></li>
+                        <li><a href="#">Web App Development</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3 footer-col">
+                    <h5>Products</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Event Ticketing</a></li>
+                        <li><a href="#">E-Commerce</a></li>
+                        <li><a href="#">CMS Website</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary border-opacity-25 mt-5 pt-4 d-flex justify-content-between flex-wrap small text-muted">
+                <span>© 2025 Intcore. All rights reserved.</span>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-muted">Privacy Policy</a>
+                    <a href="#" class="text-muted">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="assets/js/about.js"></script>
+</body>
+</html>

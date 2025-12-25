@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intcore - Creative Portfolio</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Al-Kun</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="portfolio.html" style="color:white!important">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+                </ul>
+            </div>
+            <div class="d-none d-lg-flex gap-3">
+                <a href="#" class="call-btn"><i class="fa-solid fa-phone"></i></a>
+                <a href="#contact" class="btn btn-sm btn-gradient d-flex align-items-center">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg-glow"></div>
+        
+        <!-- Decorative phones (Background) -->
+        <div class="floating-phone phone-left"><i class="fa-solid fa-mobile-screen-button"></i></div>
+        <div class="floating-phone phone-right"><i class="fa-solid fa-mobile-screen-button"></i></div>
+
+        <div class="container position-relative z-2">
+            <div class="gsap-hero-anim">
+                <div class="d-inline-flex align-items-center gap-2 border border-secondary border-opacity-25 rounded-pill px-3 py-1 mb-4 text-muted small bg-dark-glass">
+                    <span class="badge bg-danger rounded-circle p-1"> </span> 200+ Successful Projects
+                </div>
+                <h1 class="hero-title">Our <span class="text-gradient-red text-decoration-underline">Creative</span><br>Portfolio</h1>
+                <p class="hero-subtitle">
+                    Discover our success stories across mobile apps, web applications, and enterprise solutions.
+                </p>
+                
+                <div class="d-flex justify-content-center gap-3 mt-5 toggle-wrapper">
+                    <button class="btn btn-toggle active" data-target="mobile">
+                        <i class="fa-solid fa-mobile-screen me-2"></i> Mobile Apps <i class="fa-solid fa-arrow-right ms-2 opacity-50"></i>
+                    </button>
+                    <button class="btn btn-toggle" data-target="web">
+                        <i class="fa-solid fa-laptop-code me-2"></i> Web Apps <i class="fa-solid fa-arrow-right ms-2 opacity-50"></i>
+                    </button>
+                </div>
+
+                <div class="scroll-indicator mt-5">
+                    <span class="small text-muted d-block mb-2">SCROLL TO EXPLORE</span>
+                    <div class="mouse-icon">
+                        <div class="wheel"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="text-center mb-5 section-header">
+                <span class="badge-soft-red mb-2"><i class="fa-solid fa-chart-simple me-1"></i> Our Impact</span>
+                <h2>Numbers That <span class="text-gradient-red">Speak</span></h2>
+                <p>A decade of delivering exceptional digital solutions across the globe.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-6 col-lg-3">
+                    <div class="stat-card stat-anim">
+                        <div class="stat-icon bg-icon-purple"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3 class="stat-num"><span class="counter" data-target="200">0</span>+</h3>
+                        <p class="stat-label">Mobile Apps</p>
+                        <span class="stat-sub">Delivered Globaly</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="stat-card stat-anim">
+                        <div class="stat-icon bg-icon-purple"><i class="fa-solid fa-desktop"></i></div>
+                        <h3 class="stat-num"><span class="counter" data-target="153">0</span>+</h3>
+                        <p class="stat-label">Web Projects</p>
+                        <span class="stat-sub">Websites & Web Apps</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="stat-card stat-anim">
+                        <div class="stat-icon bg-icon-red"><i class="fa-solid fa-user-tie"></i></div>
+                        <h3 class="stat-num"><span class="counter" data-target="50">0</span>+</h3>
+                        <p class="stat-label">In-house Team</p>
+                        <span class="stat-sub">Developers, Designers & QA</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="stat-card stat-anim">
+                        <div class="stat-icon bg-icon-orange"><i class="fa-solid fa-star"></i></div>
+                        <h3 class="stat-num"><span class="counter" data-target="98">0</span>%</h3>
+                        <p class="stat-label">Client Satisfaction</p>
+                        <span class="stat-sub">Based on Client Feedback</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Mobile Apps -->
+    <section class="apps-section" id="mobile-apps">
+        <div class="container">
+            <div class="text-center mb-5 section-header">
+                <span class="badge-soft-red mb-2">Mobile Applications</span>
+                <h2>Our Featured <span class="text-gradient-red">Mobile Apps</span></h2>
+                <p>Crafting exceptional mobile experiences for iOS and Android platforms.</p>
+            </div>
+
+            <div class="app-showcase-wrapper">
+                <!-- Al-Ahly App (Featured Large) -->
+                <div class="row align-items-center mb-5 featured-app-row">
+                    <div class="col-lg-5 text-center mb-4 mb-lg-0">
+                        <div class="phone-mockup">
+                            <img src="https://placehold.co/300x600/1a1a1a/FFF?text=Al-Ahly+App+UI" alt="Al-Ahly App" class="img-fluid rounded-4">
+                        </div>
+                    </div>
+                    <div class="col-lg-6 offset-lg-1">
+                        <div class="app-details">
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <img src="https://placehold.co/60x60/d6001c/FFF?text=Ahly" class="rounded-3" alt="Logo">
+                                <div>
+                                    <h3 class="mb-0">Al-Ahly App</h3>
+                                    <span class="text-danger small fw-bold">Sports & Membership</span>
+                                </div>
+                            </div>
+                            
+                            <div class="tags-container mb-4">
+                                <span class="tech-tag">iOS Mobile App</span>
+                                <span class="tech-tag">Android Mobile App</span>
+                                <span class="tech-tag">Admin Dashboard</span>
+                            </div>
+
+                            <p class="text-muted mb-4">
+                                Al-Ahly SC is an app where you can renew your club's membership within minutes, follow match scores, and get exclusive team news securely.
+                            </p>
+
+                            <div class="d-flex gap-3 mb-4">
+                                <a href="#" class="store-btn">
+                                    <i class="fa-brands fa-apple fs-4"></i>
+                                    <div class="text-start lh-1">
+                                        <small class="d-block" style="font-size: 10px;">Download on</small>
+                                        <span class="fw-bold">App Store</span>
+                                    </div>
+                                </a>
+                                <a href="#" class="store-btn">
+                                    <i class="fa-brands fa-google-play fs-4"></i>
+                                    <div class="text-start lh-1">
+                                        <small class="d-block" style="font-size: 10px;">Get it on</small>
+                                        <span class="fw-bold">Google Play</span>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <a href="#" class="btn btn-gradient w-100 justify-content-center"><i class="fa-solid fa-hammer me-2"></i> Let's Build Your App</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Horizontal Scroll List -->
+                <div class="horizontal-scroll-container mt-5">
+                    <div class="scroll-track">
+                        <!-- App Card 1 -->
+                        <div class="mini-app-card active">
+                            <img src="https://placehold.co/50x50/d6001c/FFF?text=A" class="app-icon" alt="icon">
+                            <div>
+                                <h6 class="mb-0">Al-Ahly App</h6>
+                                <span class="small text-muted">Sports & Membership</span>
+                            </div>
+                        </div>
+                        <!-- App Card 2 -->
+                        <div class="mini-app-card">
+                            <img src="https://placehold.co/50x50/8b5cf6/FFF?text=LG" class="app-icon" alt="icon">
+                            <div>
+                                <h6 class="mb-0">LGe App</h6>
+                                <span class="small text-muted">Enterprise & Retail</span>
+                            </div>
+                        </div>
+                        <!-- App Card 3 -->
+                        <div class="mini-app-card">
+                            <img src="https://placehold.co/50x50/10b981/FFF?text=CC" class="app-icon" alt="icon">
+                            <div>
+                                <h6 class="mb-0">Click Cash</h6>
+                                <span class="small text-muted">Fintech & Rewards</span>
+                            </div>
+                        </div>
+                        <!-- App Card 4 -->
+                        <div class="mini-app-card">
+                            <img src="https://placehold.co/50x50/f59e0b/FFF?text=ZA" class="app-icon" alt="icon">
+                            <div>
+                                <h6 class="mb-0">Zollars App</h6>
+                                <span class="small text-muted">Fintech & Trading</span>
+                            </div>
+                        </div>
+                         <!-- App Card 5 -->
+                         <div class="mini-app-card">
+                            <img src="https://placehold.co/50x50/3b82f6/FFF?text=AM" class="app-icon" alt="icon">
+                            <div>
+                                <h6 class="mb-0">Al-Mahatta</h6>
+                                <span class="small text-muted">Automotive Services</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Web Apps -->
+    <section class="web-section" id="web-apps">
+        <div class="container">
+            <div class="text-center mb-5 section-header">
+                <span class="badge-soft-red mb-2">Web Platforms</span>
+                <h2>Our Featured <span class="text-gradient-red">Web Apps</span></h2>
+            </div>
+
+            <!-- Main Display Area -->
+            <div class="web-showcase-container">
+                <div class="row">
+                    <!-- Browser Mockup -->
+                    <div class="col-lg-8">
+                        <div class="browser-mockup fade-in-up">
+                            <div class="browser-header">
+                                <div class="dots"><span></span><span></span><span></span></div>
+                                <div class="address-bar" id="projectUrl">https://hihome.sa/</div>
+                            </div>
+                            <div class="browser-content">
+                                <img src="https://placehold.co/800x450/202020/FFF?text=HiHome+Web+Interface" id="projectImage" class="img-fluid w-100" alt="Web Interface">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Info Panel -->
+                    <div class="col-lg-4">
+                        <div class="project-info-panel fade-in-up">
+                            <div class="mb-4">
+                                <span class="badge-soft-purple mb-2" id="projectCategory">Tourism</span>
+                                <span class="text-muted ms-2 small" id="projectYear">2023</span>
+                                <h3 class="mt-2 mb-3" id="projectTitle">HiHome</h3>
+                                <p class="text-muted small" id="projectDesc">
+                                    Hi Home is a Saudi Arabian mobile application where locals from all over the world can book their stay and experience the Saudi family culture and traditions.
+                                </p>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="text-white mb-2"><i class="fa-solid fa-layer-group text-danger me-2"></i> Deliverables</h6>
+                                <div class="d-flex flex-wrap gap-2" id="projectDeliverables">
+                                    <span class="tech-pill">Website</span>
+                                    <span class="tech-pill">Web App</span>
+                                    <span class="tech-pill">Admin Dashboard</span>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <h6 class="text-white mb-2"><i class="fa-solid fa-code text-danger me-2"></i> Tech Stack</h6>
+                                <div class="d-flex flex-wrap gap-2" id="projectTech">
+                                    <div class="tech-icon" title="React"><i class="fa-brands fa-react"></i></div>
+                                    <div class="tech-icon" title="Next.js"><i class="fa-brands fa-node-js"></i></div>
+                                    <div class="tech-icon" title="TypeScript"><i class="fa-brands fa-js"></i></div>
+                                    <div class="tech-icon" title="Tailwind"><i class="fa-brands fa-css3"></i></div>
+                                </div>
+                            </div>
+
+                            <a href="#" class="btn btn-outline-light w-100 btn-sm rounded-3">Visit Live Site <i class="fa-solid fa-external-link-alt ms-2"></i></a>
+                            <a href="#" class="btn btn-gradient w-100 mt-2 btn-sm rounded-3"><i class="fa-solid fa-hammer me-2"></i> Build Similar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thumbnails Slider -->
+                <div class="thumbnails-track mt-4">
+                    <div class="thumbnail-card active" onclick="updateWebProject(0)">
+                        <span class="thumb-badge">Tourism</span>
+                        <img src="https://placehold.co/150x100/202020/FFF?text=HiHome" alt="Thumb">
+                        <div class="thumb-title">HiHome</div>
+                    </div>
+                    <div class="thumbnail-card" onclick="updateWebProject(1)">
+                        <span class="thumb-badge bg-info">Fintech</span>
+                        <img src="https://placehold.co/150x100/10b981/FFF?text=Momken" alt="Thumb">
+                        <div class="thumb-title">Al-Ahly Momken</div>
+                    </div>
+                    <div class="thumbnail-card" onclick="updateWebProject(2)">
+                        <span class="thumb-badge bg-warning text-dark">Real Estate</span>
+                        <img src="https://placehold.co/150x100/3b82f6/FFF?text=Sabbour" alt="Thumb">
+                        <div class="thumb-title">Al-Ahly Sabbour</div>
+                    </div>
+                    <div class="thumbnail-card" onclick="updateWebProject(3)">
+                        <span class="thumb-badge bg-primary">Logistics</span>
+                        <img src="https://placehold.co/150x100/6366f1/FFF?text=ATTA" alt="Thumb">
+                        <div class="thumb-title">ATTA Holding</div>
+                    </div>
+                    <div class="thumbnail-card" onclick="updateWebProject(4)">
+                        <span class="thumb-badge bg-success">EdTech</span>
+                        <img src="https://placehold.co/150x100/ec4899/FFF?text=Kydzoo" alt="Thumb">
+                        <div class="thumb-title">Kydzoo</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-soft-red mb-2">Get In Touch</span>
+                <h2>Start Your Next <span class="text-gradient-red">Big Project</span></h2>
+                <p class="text-muted">Got an idea? Tell us about it, and we'll bring it to life with world-class execution.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-card">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label text-muted small">Full Name *</label>
+                                <input type="text" class="form-control" placeholder="John Doe">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-muted small">Email Address *</label>
+                                <input type="email" class="form-control" placeholder="info@intcore.com">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-muted small">Phone Number *</label>
+                                <input type="tel" class="form-control" placeholder="+971 ...">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-muted small">Budget Range</label>
+                                <select class="form-select form-control">
+                                    <option>Select budget range</option>
+                                    <option>$10k - $25k</option>
+                                    <option>$25k+</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-muted small">Project Details</label>
+                                <textarea class="form-control" rows="3" placeholder="Tell us about your project..."></textarea>
+                            </div>
+                            <div class="col-12 text-end">
+                                <button class="btn btn-gradient px-5">Send Message <i class="fa-solid fa-paper-plane ms-2"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-4 d-block" href="#">intcore</a>
+                    <p class="small text-muted mb-4">Transforming your digital vision into reality through dedicated resources, mobile apps, and UI/UX digital marketing solutions.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-light"><i class="fa-brands fa-linkedin fs-5"></i></a>
+                        <a href="#" class="text-light"><i class="fa-brands fa-instagram fs-5"></i></a>
+                        <a href="#" class="text-light"><i class="fa-brands fa-twitter fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2 footer-col">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog & News</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3 footer-col">
+                    <h5>Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">UI/UX Design</a></li>
+                        <li><a href="#">Mobile App Development</a></li>
+                        <li><a href="#">Web App Development</a></li>
+                        <li><a href="#">Hosting & Servers</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3 footer-col">
+                    <h5>Products</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Event Ticketing</a></li>
+                        <li><a href="#">E-Commerce</a></li>
+                        <li><a href="#">CMS Website</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary border-opacity-25 mt-5 pt-4 d-flex justify-content-between flex-wrap small text-muted">
+                <span>© 2025 Intcore. All rights reserved.</span>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-muted">Privacy Policy</a>
+                    <a href="#" class="text-muted">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="assets/js/portfolio.js"></script>
+</body>
+</html>

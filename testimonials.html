@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intcore - Client Success Stories</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/testimonials.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Al-Kun</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="testimonials.html" style="color:white!important">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio </a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+                </ul>
+            </div>
+            <div class="d-none d-lg-flex gap-3">
+                <a href="#" class="call-btn"><i class="fa-solid fa-phone"></i></a>
+                <a href="#contact" class="btn btn-sm btn-gradient d-flex align-items-center">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg-glow" id="heroGlow"></div>
+        <div class="container position-relative z-2 text-center">
+            <div class="gsap-hero-anim">
+                <div class="badge-soft-red mb-3"><i class="fa-solid fa-heart me-2"></i> Client Love</div>
+                <h1 class="hero-title">Trusted by Visionaries.<br>Built for <span class="text-gradient-red">Growth.</span></h1>
+                <p class="hero-subtitle mb-5">
+                    Don't just take our word for it. Hear from the founders, CTOs, and product managers who built their future with Intcore.
+                </p>
+                
+                <!-- Trust Indicators -->
+                <div class="row justify-content-center g-4 text-white">
+                    <div class="col-auto px-4 border-end border-secondary">
+                        <div class="h2 fw-bold mb-0">98%</div>
+                        <div class="small text-muted">Retention Rate</div>
+                    </div>
+                    <div class="col-auto px-4 border-end border-secondary">
+                        <div class="h2 fw-bold mb-0">4.9/5</div>
+                        <div class="small text-muted">Clutch Rating</div>
+                    </div>
+                    <div class="col-auto px-4">
+                        <div class="h2 fw-bold mb-0">400+</div>
+                        <div class="small text-muted">Happy Clients</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spotlight Feature -->
+    <section class="spotlight-section">
+        <div class="container">
+            <div class="spotlight-card spotlight-anim">
+                <div class="row align-items-center">
+                    <div class="col-lg-5">
+                        <div class="spotlight-image-wrapper">
+                            <img src="https://placehold.co/600x700/0e101a/ffffff?text=Founder+Photo" alt="Client Spotlight" class="img-fluid rounded-4">
+                            <div class="play-button-overlay">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="spotlight-content p-4 p-lg-5">
+                            <div class="quote-icon-large"><i class="fa-solid fa-quote-left"></i></div>
+                            <h3 class="mb-4 fw-light fst-italic">"Intcore didn't just build an app; they engineered a business model. Their ability to pivot quickly and suggest technical improvements saved us months of development time."</h3>
+                            
+                            <div class="d-flex align-items-center gap-4 mt-5">
+                                <div class="client-details">
+                                    <h5 class="mb-1 text-white">Frank Di Mauro</h5>
+                                    <p class="text-muted mb-0">Founder, HaYa Chat - UK</p>
+                                </div>
+                                <div class="vr bg-secondary opacity-25"></div>
+                                <div class="project-tag">
+                                    <span class="badge-soft-border">Mobile App</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Masonry Grid Section -->
+    <section class="testimonials-grid-section">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-5">
+                <div>
+                    <h2 class="mb-2">Stories of <span class="text-gradient-red">Success</span></h2>
+                    <p class="text-muted mb-0">Real feedback from real partners.</p>
+                </div>
+                <div class="d-none d-md-block">
+                    <a href="#" class="btn-link-anim">View Case Studies <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+
+            <!-- Masonry Layout (CSS Columns) -->
+            <div class="masonry-grid" id="masonryGrid">
+                
+                <!-- Card 1 -->
+                <div class="masonry-item">
+                    <div class="t-card">
+                        <div class="t-header">
+                            <img src="https://ui-avatars.com/api/?name=Ahmed+Ali&background=3b82f6&color=fff" alt="Avatar" class="t-avatar">
+                            <div>
+                                <h6 class="t-name">Ahmed Ali</h6>
+                                <span class="t-role">CTO, TechCorp Saudi</span>
+                            </div>
+                            <div class="t-rating"><i class="fa-solid fa-star"></i> 5.0</div>
+                        </div>
+                        <p class="t-text">"The dedicated team model provided by Intcore was a game-changer. It felt like they were sitting in our office. The communication was seamless, and the code quality was top-tier."</p>
+                        <div class="t-footer">
+                            <span class="t-tag">Dedicated Team</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="masonry-item">
+                    <div class="t-card">
+                        <div class="t-header">
+                            <img src="https://ui-avatars.com/api/?name=Sarah+J&background=ff4d6d&color=fff" alt="Avatar" class="t-avatar">
+                            <div>
+                                <h6 class="t-name">Sarah Jenkins</h6>
+                                <span class="t-role">Product Manager, RetailX</span>
+                            </div>
+                            <div class="t-rating"><i class="fa-solid fa-star"></i> 5.0</div>
+                        </div>
+                        <p class="t-text">"We needed a complex e-commerce solution with custom integrations for our logistics partners. Intcore delivered ahead of schedule and under budget."</p>
+                        <div class="t-footer">
+                            <span class="t-tag">E-Commerce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="masonry-item">
+                    <div class="t-card highlight-card"> <!-- Highlight Style -->
+                        <div class="quote-mark"><i class="fa-solid fa-quote-right"></i></div>
+                        <p class="t-text text-white fs-5">"Professionalism at its finest. From the initial discovery phase to the final deployment, the attention to detail was impressive."</p>
+                        <div class="mt-4">
+                            <h6 class="t-name text-white">Mohamed Ibrahim</h6>
+                            <span class="t-role text-white-50">CEO, Al-Ahly Momken</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="masonry-item">
+                    <div class="t-card">
+                        <div class="t-header">
+                            <img src="https://ui-avatars.com/api/?name=David+R&background=10b981&color=fff" alt="Avatar" class="t-avatar">
+                            <div>
+                                <h6 class="t-name">David Ross</h6>
+                                <span class="t-role">Director, Fintech Solutions</span>
+                            </div>
+                            <div class="t-rating"><i class="fa-solid fa-star"></i> 4.8</div>
+                        </div>
+                        <p class="t-text">"Security was our main concern building a fintech app. Intcore's DevOps team implemented bank-grade security protocols that helped us pass all compliance audits easily."</p>
+                        <div class="t-footer">
+                            <span class="t-tag">Fintech App</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="masonry-item">
+                    <div class="t-card">
+                        <div class="t-header">
+                            <img src="https://ui-avatars.com/api/?name=Laila+M&background=8b5cf6&color=fff" alt="Avatar" class="t-avatar">
+                            <div>
+                                <h6 class="t-name">Laila Mourad</h6>
+                                <span class="t-role">Marketing Head, EventCo</span>
+                            </div>
+                            <div class="t-rating"><i class="fa-solid fa-star"></i> 5.0</div>
+                        </div>
+                        <p class="t-text">"The UI/UX design team blew us away. They took our rough ideas and turned them into a stunning, user-friendly interface that our customers love."</p>
+                        <div class="t-footer">
+                            <span class="t-tag">UI/UX Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="masonry-item">
+                    <div class="t-card">
+                        <div class="t-header">
+                            <img src="https://ui-avatars.com/api/?name=Omar+K&background=f59e0b&color=fff" alt="Avatar" class="t-avatar">
+                            <div>
+                                <h6 class="t-name">Omar Khaled</h6>
+                                <span class="t-role">Operations, Logistics Inc</span>
+                            </div>
+                            <div class="t-rating"><i class="fa-solid fa-star"></i> 4.9</div>
+                        </div>
+                        <p class="t-text">"Reliable partners. We've been working with them for 3 years now on maintenance and updates."</p>
+                        <div class="t-footer">
+                            <span class="t-tag">Support</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Shorts Section -->
+    <section class="video-reviews-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge-soft-red mb-2">Watch Reviews</span>
+                <h2>Clients On <span class="text-gradient-red">Camera</span></h2>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="video-card video-anim">
+                        <img src="https://placehold.co/600x400/111/fff?text=Client+Review+1" alt="Video" class="video-thumb">
+                        <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+                        <div class="video-overlay">
+                            <h6 class="text-white mb-0">Project Kickoff Experience</h6>
+                            <span class="small text-white-50">2:30 min</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="video-card video-anim">
+                        <img src="https://placehold.co/600x400/222/fff?text=Client+Review+2" alt="Video" class="video-thumb">
+                        <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+                        <div class="video-overlay">
+                            <h6 class="text-white mb-0">Why We Chose Intcore</h6>
+                            <span class="small text-white-50">1:45 min</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="video-card video-anim">
+                        <img src="https://placehold.co/600x400/111/fff?text=Client+Review+3" alt="Video" class="video-thumb">
+                        <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+                        <div class="video-overlay">
+                            <h6 class="text-white mb-0">Results After 6 Months</h6>
+                            <span class="small text-white-50">3:10 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <h2 class="mb-3">Ready to write your <br><span class="text-gradient-red">Success Story?</span></h2>
+                        <p class="text-muted mb-4">Join 400+ satisfied clients and let's build something extraordinary together.</p>
+                        <a href="#" class="btn btn-gradient btn-lg">Start Your Project <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                    </div>
+                    <div class="col-lg-5 text-center d-none d-lg-block">
+                         <i class="fa-solid fa-rocket cta-icon-float"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-4 d-block" href="#">intcore</a>
+                    <p class="small text-muted mb-4">Transforming your digital vision into reality through dedicated resources, mobile apps, and UI/UX digital marketing solutions.</p>
+                </div>
+                <div class="col-6 col-lg-2 footer-col">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3 footer-col">
+                    <h5>Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">UI/UX Design</a></li>
+                        <li><a href="#">Mobile App Development</a></li>
+                        <li><a href="#">Web App Development</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3 footer-col">
+                    <h5>Products</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Event Ticketing</a></li>
+                        <li><a href="#">E-Commerce</a></li>
+                        <li><a href="#">CMS Website</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary border-opacity-25 mt-5 pt-4 d-flex justify-content-between flex-wrap small text-muted">
+                <span>© 2025 Intcore. All rights reserved.</span>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-muted">Privacy Policy</a>
+                    <a href="#" class="text-muted">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="assets/js/testimonials.js"></script>
+</body>
+</html>
